@@ -1,5 +1,3 @@
-Welcome to the potatoes-eating-camels wiki!
-
 This is all you need to know about me! But all is hidden so the police can never find me eheheh.
 
 However, I do not want to hide forever! I truly believe that we should all be friends.
